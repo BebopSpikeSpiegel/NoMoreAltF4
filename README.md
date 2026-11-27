@@ -55,6 +55,8 @@ Force-quit a mission with one key (None, F8 to F12; off by default). Presses wit
 
 All on game 3.290.1.0 with ZHMModSDK v4.2.1.
 
+**Game 3.300.0 (checked 2026-11-27):** the same v1.0.0 build runs unchanged with ZHMModSDK v4.2.1. A story mission failure was contained, a no-save mission was saved and loaded, and an Elusive Target was played to completion with Seamless on. Containing an Elusive Target or Arcade failure, the Terminate kill and Freelancer have not been re-tested on 3.300.
+
 | Case | Result |
 |------|--------|
 | Terminate on a real Elusive Target failure | Attempt kept |
@@ -74,7 +76,7 @@ Not tested yet: a Freelancer showdown with Seamless, an objective failure on a l
 
 ## Compatibility
 
-Built against **ZHMModSDK v4.2.1** and tested on game build **3.290.1.0**. Always run the ZHMModSDK version that matches your game version: a mismatch can hang or crash the game.
+Built against **ZHMModSDK v4.2.1** and tested on game build **3.290.1.0**; it also runs on **3.300.0** with the same SDK (see above). Always run the ZHMModSDK version that matches your game version: a mismatch can hang or crash the game.
 
 > **QuickSave mod (SDK v4.2+):** the SDK bundles a QuickSave mod that uses **F9 to quick-load**. If you enable it, do not use F9 as the abort key. Pick F8 or F10 to F12.
 
@@ -140,6 +142,8 @@ NoMoreAltF4 是《杀手：暗杀世界》的 ZHMModSDK 插件，用来防止任
 5. `Terminate Game Process on Death/Failure` 请保持开启：无缝保护遇到异常时会靠它自动关游戏保底。
 
 **已实测（游戏 3.290.1.0）**：剧情关卡、街机模式、真实的行踪不定的目标（阵亡 2 次、退出 2 次都被拦下，目标仍可游玩，之后正常完成）。自由职业者的无缝保护是实验功能，默认关闭；失败后结算画面会报错，请选“前往菜单”，再重新进入自由职业者。
+
+**游戏 3.300.0（2026-11-27 检查）**：同一个 v1.0.0 配合 ZHMModSDK v4.2.1 可直接使用。已确认：剧情关卡失败被拦下、无存档关卡可存档读档、开着无缝保护正常完成了一个行踪不定的目标。行踪不定的目标或街机模式的失败拦截、关闭游戏式保护、自由职业者尚未在 3.300 上重新测试。
 
 **注意**
 
